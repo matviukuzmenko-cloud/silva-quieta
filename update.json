@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "title": "Silva Quieta 2.0.0",
+  "downloadURL": "https://github.com/matviikuzmenko-cloud/silva-quieta/releases/download/v2.0.0/Silva-Quieta-2.0.0.dmg",
+  "changelog": [
+    "Режим Terra: живые острова вокруг иконок рабочего стола, реагирующие на курсор",
+    "2.5D-параллакс и живые 4K-обои",
+    "Расписание сцен",
+    "Синхронизация экрана блокировки (Lock Screen)"
+  ]
+}
