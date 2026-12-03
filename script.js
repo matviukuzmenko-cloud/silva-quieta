@@ -41,7 +41,7 @@
     } catch (e) {}
     return null;
   }
-  function loadStats() {
+  function loadStats() { return;
     if (!window.fetch || !$('.js-dl-total, .js-stars, [data-asset], [data-app], [data-adate]')) return;
     stats = readCache();
     renderStats();
@@ -495,6 +495,18 @@
   window.addEventListener('pageshow', (e) => { if (e.persisted) checkSite(); });
 
   /* stats: shared/silva.js */
+
+  const tv = $('#terra-video');
+  if (tv) {
+    const fallback = () => { tv.controls = true; };
+    const play = () => { const p = tv.play(); if (p && p.catch) p.catch(fallback); };
+    if (reduced) fallback();
+    else if ('IntersectionObserver' in window) {
+      new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) play(); else tv.pause(); }), { threshold: 0.2 }).observe(tv);
+    } else play();
+    tv.addEventListener('error', fallback);
+  }
+
 })();
 
 /* Автообновление кэша: если на сервере изменились страница, CSS или JS,
