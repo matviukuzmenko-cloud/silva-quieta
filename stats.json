@@ -1,7 +1,17 @@
 {
-  "quieta": 0,
-  "memo": 0,
-  "arca": 3,
-  "total": 3,
-  "stars": 2
+  "quieta": 4,
+  "memo": 5,
+  "arca": 5,
+  "total": 14,
+  "stars": 2,
+  "assets": {
+    "Silva-Quieta-2.1.0.dmg": 4,
+    "Silva-Memo-1.1.0.dmg": 5,
+    "Silva-Arca-1.0.0.dmg": 5
+  },
+  "dates": {
+    "Silva-Quieta-2.1.0.dmg": "2026-12-01T11:57:30Z",
+    "Silva-Memo-1.1.0.dmg": "2026-12-01T08:34:47Z",
+    "Silva-Arca-1.0.0.dmg": "2026-11-29T19:47:50Z"
+  }
 }
