@@ -531,4 +531,3 @@
 })();
 
 /* Зимний декор */
-for (const src of ['intro.js?v=5', 'snow.js?v=5']) document.head.appendChild(Object.assign(document.createElement('script'), { src }));
