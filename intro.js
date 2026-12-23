@@ -134,15 +134,15 @@
 #silva-intro .si-stage{position:relative;display:flex;align-items:center;justify-content:center;gap:28px;transform:scale(1.28) translateZ(0)}
 #silva-intro .si-lockup{display:flex;flex-direction:column;align-items:flex-start}
 #silva-intro svg{display:block;width:58px;height:84px;max-width:none;overflow:visible}
-#silva-intro .si-tree{fill:#fff;fill-opacity:0;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:si-draw 1.05s cubic-bezier(.22,1,.36,1) forwards,si-fill .42s ease .82s forwards}
-#silva-intro .si-hat{opacity:0;transform-box:fill-box;transform-origin:45% 100%;animation:si-hat .72s cubic-bezier(.34,1.56,.64,1) 1.08s forwards}
+#silva-intro .si-tree{fill:#fff;fill-opacity:0;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:si-draw 1.2s cubic-bezier(.22,1,.36,1) forwards,si-fill .3s ease .82s forwards}
+#silva-intro .si-hat{opacity:0;transform-box:fill-box;transform-origin:45% 100%;animation:si-hat .6s cubic-bezier(.34,1.56,.64,1) 1s forwards}
 #silva-intro .si-hat .si-cap{fill:url(#si-cap-red)}
 #silva-intro .si-hat .si-fold{fill:url(#si-cap-fold)}
 #silva-intro .si-hat .si-cuff{fill:url(#si-cuff)}
-#silva-intro .si-hat .si-pom{fill:url(#si-pom);transform-box:fill-box;transform-origin:40% 60%;animation:si-pom 2s ease-in-out 1.72s infinite}
+#silva-intro .si-hat .si-pom{fill:url(#si-pom);transform-box:fill-box;transform-origin:40% 60%;animation:si-pom 1.2s ease-in-out 1.6s infinite}
 #silva-intro .si-word{display:flex;font:600 54px/1 -apple-system,BlinkMacSystemFont,'SF Pro Display',Inter,sans-serif;letter-spacing:-.035em;white-space:nowrap}
-#silva-intro .si-word b{display:inline-block;opacity:0;filter:blur(8px);transform:translateX(-6px);animation:si-letter .5s cubic-bezier(.22,1,.36,1) forwards}
-#silva-intro .si-sub{margin-top:10px;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,sans-serif;font-size:13px;letter-spacing:.04em;line-height:1.2;opacity:0;animation:si-sub .7s cubic-bezier(.22,1,.36,1) 1.55s forwards}
+#silva-intro .si-word b{display:inline-block;opacity:0;filter:blur(8px);transform:translateX(-6px);animation:si-letter .8s cubic-bezier(.22,1,.36,1) forwards}
+#silva-intro .si-sub{margin-top:10px;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,sans-serif;font-size:13px;letter-spacing:.04em;line-height:1.2;opacity:0;animation:si-sub .65s cubic-bezier(.22,1,.36,1) 1.55s forwards}
 :root[data-theme="light"] #silva-intro .si-tree{fill:#111318;stroke:#111318}
 :root[data-theme="light"] #silva-intro .si-word,:root[data-theme="light"] #silva-intro .si-sub{color:#111318}
 @keyframes si-draw{to{stroke-dashoffset:0}}
@@ -167,7 +167,7 @@
   overlay.id = 'silva-intro';
   overlay.setAttribute('aria-hidden', 'true');
   const letters = [...'Silva'].map((c, i) =>
-    `<b style="animation-delay:${(1.02 + i * 0.06).toFixed(2)}s">${c}</b>`
+    `<b style="animation-delay:${(1.4 + i * 0.16).toFixed(2)}s">${c}</b>`
   ).join('');
   overlay.innerHTML =
     '<div class="si-stage"><svg viewBox="0 0 385 562.25">' +
@@ -195,9 +195,9 @@
   document.head.appendChild(style);
   document.documentElement.appendChild(overlay);
 
-  const duration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 980 : 2400;
+  const duration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 980 : 3000;
   doneTimer = setTimeout(() => {
-    overlay.style.animation = 'si-out .45s cubic-bezier(.22,1,.36,1) forwards';
-  }, duration - 450);
+    overlay.style.animation = 'si-out .5s cubic-bezier(.22,1,.36,1) forwards';
+  }, 2500);
   setTimeout(done, duration);
 })();
