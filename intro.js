@@ -2,6 +2,14 @@
   if (window.__silvaIntro) return;
   window.__silvaIntro = true;
 
+  try {
+    const params = new URLSearchParams(location.search);
+    if (params.get('from') === 'ecosystem') {
+      history.replaceState(null, '', location.pathname + location.hash);
+      return;
+    }
+  } catch (e) {}
+
   const css = `
 #silva-intro{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;gap:18px;background:rgba(8,10,14,.94);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);cursor:pointer;animation:si-out .5s ease 2.75s forwards}
 #silva-intro svg{display:block;width:55px;height:80px;max-width:none;overflow:visible;filter:drop-shadow(0 0 8px rgba(255,255,255,.6))}
