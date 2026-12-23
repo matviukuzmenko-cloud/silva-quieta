@@ -7,6 +7,7 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   const lang = () => (root.lang === 'en' ? 'en' : 'ru');
+  if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) root.classList.add('is-apple'); // символ Apple есть только в шрифтах Apple
 
   const GH_REPO = 'matviukuzmenko-cloud/silva-quieta';
   const GH_API = 'https://api.github.com/repos/' + GH_REPO;
