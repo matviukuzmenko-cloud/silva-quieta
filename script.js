@@ -530,6 +530,5 @@
   } catch (e) {}
 })();
 
-/* Зимний снег */
-document.head.appendChild(Object.assign(document.createElement('script'), { src: 'snow.js?v=4' }));
-document.head.appendChild(Object.assign(document.createElement('script'), { src: 'intro.js' }));
+/* Зимний декор */
+for (const src of ['intro.js?v=5', 'snow.js?v=5']) document.head.appendChild(Object.assign(document.createElement('script'), { src }));
