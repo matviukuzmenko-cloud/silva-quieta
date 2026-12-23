@@ -1,6 +1,11 @@
 (() => {
   'use strict';
 
+  const navSkip = location.hash === '#nav';
+  if (navSkip) {
+    history.replaceState(null, '', location.pathname + location.search);
+  }
+
   const THEME_COOKIE = 'silva_theme';
   const THEME_KEY = 'sq-theme';
   const root = document.documentElement;
@@ -84,31 +89,15 @@
     try { url = new URL(link.href, location.href); } catch (e) { return; }
     const host = url.hostname.toLowerCase();
     if (host === 'silvaquieta.com' || host.endsWith('.silvaquieta.com')) {
-      document.cookie = 'silva_nav=1; domain=.silvaquieta.com; path=/; max-age=10; SameSite=Lax';
+      url.hash = 'nav';
+      link.href = url.href;
     }
   }, true);
 
   if (window.__silvaIntro) return;
   window.__silvaIntro = true;
 
-  const navigation = performance.getEntriesByType('navigation')[0];
-  const isReload = navigation && navigation.type === 'reload';
-  if (isReload) {
-    document.cookie = 'silva_nav=0; domain=.silvaquieta.com; path=/; max-age=0; SameSite=Lax';
-  }
-  if (readCookie('silva_nav') === '1' && !isReload) {
-    document.cookie = 'silva_nav=0; domain=.silvaquieta.com; path=/; max-age=0; SameSite=Lax';
-    return;
-  }
-  let referrerInside = false;
-  try {
-    referrerInside = !!document.referrer
-      && new URL(document.referrer).hostname.toLowerCase().endsWith('.silvaquieta.com')
-      || !!document.referrer
-      && new URL(document.referrer).hostname.toLowerCase() === 'silvaquieta.com';
-  } catch (e) {}
-
-  if (!isReload && referrerInside) return;
+  if (navSkip) return;
 
   const css = `
 #silva-intro{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 48%,rgba(25,93,70,.24),transparent 34%),rgba(7,12,17,.96);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);cursor:pointer;color:#fff;animation:si-screen-in .45s ease-out forwards}
