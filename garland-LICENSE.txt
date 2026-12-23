@@ -1,0 +1,5 @@
+Garland asset
+Source: https://api.iconify.design/mdi/christmas-lights.svg
+Icon collection: Material Design Icons (Pictogrammers)
+License: Apache-2.0
+License URL: https://github.com/Templarian/MaterialDesign/blob/master/LICENSE
