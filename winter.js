@@ -9,22 +9,22 @@
   const NS = 'http://www.w3.org/2000/svg';
   const uri = s => 'data:image/svg+xml,' + encodeURIComponent(s);
 
-  // Лампочка гирлянды: "light-bulb" из Fluent Emoji, (c) Microsoft Corporation, лицензия MIT.
-  // https://github.com/microsoft/fluentui-emoji
-  const BULB = uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g fill="none"><circle cx="15.868" cy="28.102" r="1.773" fill="url(#ir8smLe)"/><rect width="6.781" height="6.719" x="12.516" y="22.172" fill="url(#iFZFAHd)" rx="1.25"/><rect width="6.781" height="6.719" x="12.516" y="22.172" fill="url(#iVVkd1c)" rx="1.25"/><rect width="6.781" height="6.719" x="12.516" y="22.172" fill="url(#i1gDxyb)" rx="1.25"/><rect width="6.781" height="6.719" x="12.516" y="22.172" fill="url(#itUTe3c)" rx="1.25"/><g><path fill="url(#ig1mZec)" d="M15.767 22.969h.054c.556-.003 1.834-.024 2.347-.117c.55-.1.621-.375.719-.805c.602-2.654 1.612-3.674 2.288-4.356q.157-.157.286-.296c.293-.322.547-.606.74-.825a8.648 8.648 0 1 0-12.644-.057c.2.226.472.531.792.882a7 7 0 0 0 .286.296c.675.682 1.686 1.703 2.288 4.356c.098.43.169.705.719.805c.511.093 1.546.114 2.07.116z"/><path fill="url(#ioDOu1d)" d="M15.767 22.969h.054c.556-.003 1.834-.024 2.347-.117c.55-.1.621-.375.719-.805c.602-2.654 1.612-3.674 2.288-4.356q.157-.157.286-.296c.293-.322.547-.606.74-.825a8.648 8.648 0 1 0-12.644-.057c.2.226.472.531.792.882a7 7 0 0 0 .286.296c.675.682 1.686 1.703 2.288 4.356c.098.43.169.705.719.805c.511.093 1.546.114 2.07.116z"/></g><circle cx="17.462" cy="6.953" r="3.328" fill="url(#iuNAZMb)"/><g><path fill="#FFAD55" d="M15.479 22.966c-.035-2.172-.208-3.602-.472-4.598c-.303-1.147-.728-1.72-1.178-2.173l-.005-.006l-.006-.005a2.984 2.984 0 1 1 4.101 0l-.006.005l-.006.006c-.441.446-.872.98-1.179 2.118c-.266.985-.44 2.42-.475 4.651c.302-.005.663-.014 1.001-.03c.036-2.168.206-3.496.44-4.36c.252-.937.577-1.325.918-1.67a3.984 3.984 0 1 0-5.488 0c.333.337.662.758.917 1.72c.232.879.4 2.204.437 4.31c.347.02.712.028 1 .032"/></g><g><path stroke="url(#it586iq)" stroke-width=".25" d="M16.879 22.739c0-4.771.731-5.533 1.515-6.324a3.484 3.484 0 1 0-4.788 0c.784.791 1.511 2.161 1.511 6.324"/></g><g><rect width="6.811" height="1.07" x="12.43" y="25.123" fill="#7E6693" rx=".535" transform="rotate(-8.905 12.43 25.123)"/></g><g><rect width="6.811" height="1.07" x="12.43" y="27.494" fill="#7E6693" rx=".535" transform="rotate(-8.905 12.43 27.494)"/></g><rect width="8.32" height="1.102" x="11.685" y="27.463" fill="url(#iRZg9uD)" rx=".551" transform="rotate(-8.905 11.685 27.463)"/><rect width="8.32" height="1.102" x="11.685" y="27.463" fill="url(#iMKH0dc)" rx=".551" transform="rotate(-8.905 11.685 27.463)"/><rect width="8.32" height="1.102" x="11.685" y="27.463" fill="url(#iQw9b8c)" rx=".551" transform="rotate(-8.905 11.685 27.463)"/><rect width="8.32" height="1.102" x="11.685" y="27.463" fill="url(#iNhme0c)" rx=".551" transform="rotate(-8.905 11.685 27.463)"/><rect width="8.32" height="1.102" x="11.685" y="25.086" fill="url(#igJoQRa)" rx=".551" transform="rotate(-8.905 11.685 25.086)"/><rect width="8.32" height="1.102" x="11.685" y="25.086" fill="url(#iQNjDSr)" rx=".551" transform="rotate(-8.905 11.685 25.086)"/><rect width="8.32" height="1.102" x="11.685" y="25.086" fill="url(#ivQixjp)" rx=".551" transform="rotate(-8.905 11.685 25.086)"/><rect width="8.32" height="1.102" x="11.685" y="25.086" fill="url(#iA8ECmu)" rx=".551" transform="rotate(-8.905 11.685 25.086)"/><defs><linearGradient id="iFZFAHd" x1="19.297" x2="12.516" y1="25.802" y2="25.802" gradientUnits="userSpaceOnUse"><stop stop-color="#CDC2D1"/><stop offset="1" stop-color="#947C8D"/></linearGradient><linearGradient id="iVVkd1c" x1="12.181" x2="13.837" y1="26.313" y2="26.313" gradientUnits="userSpaceOnUse"><stop stop-color="#8A7B88"/><stop offset="1" stop-color="#8A7B88" stop-opacity="0"/></linearGradient><linearGradient id="itUTe3c" x1="17.462" x2="17.462" y1="28.891" y2="27.625" gradientUnits="userSpaceOnUse"><stop stop-color="#7E5F9E"/><stop offset="1" stop-color="#7E5F9E" stop-opacity="0"/></linearGradient><linearGradient id="iuNAZMb" x1="16.298" x2="19.72" y1="8.027" y2="5.361" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".594" stop-color="#fff"/></linearGradient><linearGradient id="it586iq" x1="19.72" x2="15.714" y1="10.997" y2="20.54" gradientUnits="userSpaceOnUse"><stop stop-color="#FFBF5C"/><stop offset="1" stop-color="#FFBF5C" stop-opacity="0"/></linearGradient><linearGradient id="iRZg9uD" x1="15.744" x2="15.823" y1="27.472" y2="28.687" gradientUnits="userSpaceOnUse"><stop stop-color="#B1969A"/><stop offset="1" stop-color="#DAD2E2"/></linearGradient><linearGradient id="iMKH0dc" x1="16.715" x2="16.713" y1="28.542" y2="27.751" gradientUnits="userSpaceOnUse"><stop stop-color="#8A68A9"/><stop offset="1" stop-color="#DEC2E3" stop-opacity="0"/></linearGradient><linearGradient id="iQw9b8c" x1="11.587" x2="14.374" y1="28.086" y2="27.938" gradientUnits="userSpaceOnUse"><stop stop-color="#958387"/><stop offset="1" stop-color="#958387" stop-opacity="0"/></linearGradient><linearGradient id="igJoQRa" x1="15.744" x2="15.823" y1="25.096" y2="26.31" gradientUnits="userSpaceOnUse"><stop stop-color="#B1969A"/><stop offset="1" stop-color="#DAD2E2"/></linearGradient><linearGradient id="iQNjDSr" x1="16.715" x2="16.713" y1="26.165" y2="25.374" gradientUnits="userSpaceOnUse"><stop stop-color="#8A68A9"/><stop offset="1" stop-color="#DEC2E3" stop-opacity="0"/></linearGradient><linearGradient id="ivQixjp" x1="11.587" x2="14.374" y1="25.71" y2="25.561" gradientUnits="userSpaceOnUse"><stop stop-color="#958387"/><stop offset="1" stop-color="#958387" stop-opacity="0"/></linearGradient><radialGradient id="ir8smLe" cx="0" cy="0" r="1" gradientTransform="matrix(-.10937 .9375 -2.17141 -.25333 16.337 29.11)" gradientUnits="userSpaceOnUse"><stop offset=".268" stop-color="#AC90C6"/><stop offset="1" stop-color="#8E6AAA"/></radialGradient><radialGradient id="i1gDxyb" cx="0" cy="0" r="1" gradientTransform="matrix(.01964 .82464 -3.67138 .08742 17.305 22.64)" gradientUnits="userSpaceOnUse"><stop offset=".229" stop-color="#EDE2EB"/><stop offset="1" stop-color="#C8BCCB" stop-opacity="0"/></radialGradient><radialGradient id="ig1mZec" cx="0" cy="0" r="1" gradientTransform="rotate(138.066 8.221 7.81)scale(9.91369 8.17473)" gradientUnits="userSpaceOnUse"><stop offset=".286" stop-color="#FFEC87"/><stop offset="1" stop-color="#FFCD4B"/></radialGradient><radialGradient id="ioDOu1d" cx="0" cy="0" r="1" gradientTransform="matrix(-12.31245 -7.81251 7.51457 -11.8429 20.493 13.438)" gradientUnits="userSpaceOnUse"><stop offset=".622" stop-color="#FFB239" stop-opacity="0"/><stop offset="1" stop-color="#FFB239"/></radialGradient><radialGradient id="iNhme0c" cx="0" cy="0" r="1" gradientTransform="matrix(-.0047 .8375 -4.95703 -.0278 18.58 27.84)" gradientUnits="userSpaceOnUse"><stop offset=".127" stop-color="#FCF0FC"/><stop offset="1" stop-color="#E5C9E3" stop-opacity="0"/></radialGradient><radialGradient id="iA8ECmu" cx="0" cy="0" r="1" gradientTransform="matrix(-.0047 .8375 -4.95701 -.02777 18.58 25.463)" gradientUnits="userSpaceOnUse"><stop offset=".127" stop-color="#FCF0FC"/><stop offset="1" stop-color="#E5C9E3" stop-opacity="0"/></radialGradient></defs></g></svg>');
+  // Тонкая ретро-гирлянда собирается из DOM-элементов без внешних эмодзи.
   const ball = uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><radialGradient id="g" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f1f6fe"/><stop offset="1" stop-color="#b4c6e2"/></radialGradient></defs><circle cx="32" cy="32" r="31" fill="url(#g)" stroke="#8fa3c2" stroke-opacity=".5"/></svg>');
   const grain = uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#8ea4c6" fill-opacity=".4"><circle cx="18" cy="24" r="3"/><circle cx="43" cy="17" r="2"/><circle cx="47" cy="40" r="3.5"/><circle cx="27" cy="49" r="2.5"/><circle cx="33" cy="33" r="1.5"/><circle cx="12" cy="39" r="1.5"/></svg>');
-  const cord = uri('<svg xmlns="http://www.w3.org/2000/svg" width="96" height="16" fill="none"><path d="M0 2Q48 22 96 2" stroke="#23302a" stroke-width="2"/><path d="M0 1.4Q48 21.4 96 1.4" stroke="#7b8d80" stroke-width=".6"/></svg>');
+  const cord = uri('<svg xmlns="http://www.w3.org/2000/svg" width="130" height="26" fill="none"><path d="M0 3Q32.5 24 65 12T130 3" stroke="#172019" stroke-width="1.8"/><path d="M0 2.2Q32.5 23.2 65 11.2T130 2.2" stroke="#59665d" stroke-width=".55"/></svg>');
 
   const style = document.createElement('style');
   style.textContent = `body{isolation:isolate}
 .topbar{padding-top:34px}html{scroll-padding-top:90px}.section{scroll-margin-top:90px}
 .site-footer{position:relative;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
 @media (max-width:760px){.menu{top:90px}}
-.silva-garland{position:absolute;top:0;left:0;right:0;height:38px;pointer-events:none;user-select:none;-webkit-user-select:none;background:url("${cord}") repeat-x 0 0/96px 16px}
-.silva-bulb{position:absolute;top:6px;width:26px;height:30px;pointer-events:auto;transform-origin:50% 0}
-.silva-bulb img{position:absolute;left:-2px;top:-2px;width:30px;height:30px;max-width:none;transform:rotate(180deg);animation:silva-flicker var(--t) ease-in-out var(--d) infinite}
-.silva-bulb i{position:absolute;left:-9px;top:-3px;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle,var(--c) 0,transparent 68%);animation:silva-glow var(--t) ease-in-out var(--d) infinite}
+.silva-garland{position:absolute;top:0;left:0;right:0;height:38px;pointer-events:none;user-select:none;-webkit-user-select:none;background:url("${cord}") repeat-x 0 0/130px 26px}
+.silva-bulb{position:absolute;top:7px;width:16px;height:24px;pointer-events:auto;transform-origin:50% 0}
+.silva-bulb .glass{position:absolute;left:1px;top:5px;width:14px;height:17px;border-radius:55% 55% 48% 48%;border:1px solid rgba(255,255,255,.78);background:radial-gradient(circle at 35% 28%,#fff 0 7%,var(--c) 18%,rgba(255,170,60,.7) 58%,rgba(255,126,34,.18) 72%,transparent 74%);box-shadow:0 0 7px var(--c),0 0 15px var(--c),0 0 24px rgba(255,180,70,.24);mix-blend-mode:screen;animation:silva-flicker var(--t) ease-in-out var(--d) infinite}
+.silva-bulb .glass:after{content:"";position:absolute;left:5px;top:6px;width:4px;height:7px;border-left:1px solid rgba(255,248,205,.9);border-right:1px solid rgba(255,214,126,.8);border-radius:50%;filter:drop-shadow(0 0 2px #fff)}
+.silva-bulb .base{position:absolute;left:4px;top:20px;width:8px;height:4px;border-radius:1px 1px 2px 2px;background:linear-gradient(90deg,#9a8461,#e1d2af 35%,#7e6a50)}
+.silva-bulb i{position:absolute;left:-10px;top:-5px;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle,var(--c) 0,rgba(255,190,90,.25) 26%,transparent 68%);mix-blend-mode:screen;animation:silva-glow var(--t) ease-in-out var(--d) infinite}
 .silva-bulb.sway{animation:silva-sway 1.8s ease-out}
 @keyframes silva-glow{0%,100%{opacity:.2}45%{opacity:.6}60%{opacity:.45}75%{opacity:.55}}
 @keyframes silva-flicker{0%,100%{opacity:.82}45%{opacity:1}60%{opacity:.93}75%{opacity:1}}
@@ -37,7 +37,7 @@
 html.snow-over,html.snow-over *{cursor:grab!important}
 html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!important;-webkit-user-select:none!important}
 .silva-snow{position:fixed;left:0;top:0;pointer-events:none;z-index:1000}
-@media (prefers-reduced-motion:reduce){.silva-bulb i,.silva-bulb img,.silva-bulb.sway{animation:none}}`;
+@media (prefers-reduced-motion:reduce){.silva-bulb i,.silva-bulb .glass,.silva-bulb.sway{animation:none}}`;
   document.head.appendChild(style);
 
   const defs = document.createElementNS(NS, 'svg');
@@ -45,19 +45,31 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
   defs.innerHTML = '<linearGradient id="silva-snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f6f9ff"/><stop offset="1" stop-color="#d3deef"/></linearGradient>';
   document.body.appendChild(defs);
 
-  // Сугробы: неподвижный SVG, форма пересчитывается только при изменении ширины.
+  // Сугробы: динамическая сетка высот с плавной регенерацией.
   const drifts = new Map();
   function shape(el, w) {
     const R = Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0, 32), n = Math.ceil(w / 3), s = rand(0, 9);
-    const up = [], down = [], top = [];
+    const base = [], targetH = [], up = [], down = [];
     for (let i = 0; i <= n; i++) {
       const x = i * w / n, e = Math.min(x, w - x);
       const y = HEAD + (e < R ? R - Math.sqrt(R * R - (R - e) ** 2) : 0);
       const h = (9 + 2.6 * Math.sin(x / 73 + s) + 1.5 * Math.sin(x / 29 + s * 3) + 8 * Math.exp(-(((x - 40) / 46) ** 2)) + 6 * Math.exp(-(((w - x - 55) / 60) ** 2))) * Math.min(1, Math.sqrt(e / 16));
-      top.push(y - h - HEAD);
+      const bh = y - HEAD;
+      base.push(bh); targetH.push(h);
       up.push(`${x.toFixed(1)} ${(y - h).toFixed(1)}`); down.unshift(`${x.toFixed(1)} ${(y + 2).toFixed(1)}`);
     }
-    return { d: `M${up.join('L')}L${down.join('L')}Z`, top };
+    return { d: `M${up.join('L')}L${down.join('L')}Z`, base, targetH, n };
+  }
+  function renderDrift(d) {
+    const up = [], down = [], top = [];
+    for (let i = 0; i < d.curH.length; i++) {
+      const x = i * d.w / d.n, y = HEAD + d.base[i];
+      const h = d.curH[i];
+      top.push(d.base[i] - h);
+      up.push(`${x.toFixed(1)} ${(y - h).toFixed(1)}`); down.unshift(`${x.toFixed(1)} ${(y + 2).toFixed(1)}`);
+    }
+    d.top = top;
+    d.svg.firstChild.setAttribute('d', `M${up.join('L')}L${down.join('L')}Z`);
   }
   // Высота поверхности сугроба относительно верхнего края карточки.
   function surface(d, x) {
@@ -73,11 +85,14 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
       if (!d) {
         const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'silva-drift'); svg.setAttribute('aria-hidden', 'true');
         svg.appendChild(document.createElementNS(NS, 'path'));
-        document.body.appendChild(svg); drifts.set(el, d = { svg, w: 0 });
+        document.body.appendChild(svg); drifts.set(el, d = { svg, w: 0, curH: [], targetH: [], eatUntil: [], base: [], top: [], n: 0 });
       }
       if (d.w !== w) {
-        const s = shape(el, w); d.w = w; d.top = s.top;
-        d.svg.setAttribute('width', w); d.svg.setAttribute('height', HEAD + 40); d.svg.firstChild.setAttribute('d', s.d);
+        const s = shape(el, w);
+        d.w = w; d.n = s.n; d.base = s.base; d.targetH = s.targetH;
+        d.curH = s.targetH.slice(); d.eatUntil = new Array(s.targetH.length).fill(0);
+        d.svg.setAttribute('width', w); d.svg.setAttribute('height', HEAD + 40);
+        renderDrift(d);
       }
       d.X = r.left + scrollX + (r.width - w) / 2; d.Y = r.top + scrollY;
       d.alpha = +getComputedStyle(el.closest('.reveal') || el).opacity;
@@ -93,25 +108,17 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
   const garland = document.createElement('div'); garland.className = 'silva-garland'; garland.setAttribute('aria-hidden', 'true');
   if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
   host.appendChild(garland);
-  // Перекрашиваются только тёплые цвета стекла, металл цоколя остаётся как в оригинале.
-  const tint = shift => !shift ? BULB : BULB.replace(/%23([0-9a-f]{6})/gi, (m, hex) => {
-    const [r, g, b] = [0, 2, 4].map(i => parseInt(hex.substr(i, 2), 16) / 255);
-    const max = Math.max(r, g, b), min = Math.min(r, g, b);
-    if (r - b < .12 || g < b - .05 || r < g) return m;
-    const l = (max + min) / 2, a = max - min ? (max - min) / 2 : 0, h = 60 * (g - b) / (max - min) + shift;
-    const ch = n => { const k = (n + h / 30 + 24) % 12; return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))).toString(16).padStart(2, '0'); };
-    return '%23' + ch(0) + ch(8) + ch(4);
-  });
-  const colors = [[0, '#ffc44d'], [-38, '#ff6a4d'], [90, '#62d67a'], [172, '#62a8ff']].map(([shift, glow]) => [tint(shift), glow]);
+  const colors = ['#ffc44d', '#ff704d', '#91c66a', '#62a8ff'];
   let strung = -1;
   function string() {
-    const n = Math.floor(garland.offsetWidth / 48);
+    const n = Math.max(0, Math.floor((garland.offsetWidth - 24) / 65) + 1);
     if (n === strung) return; strung = n; garland.textContent = '';
     for (let i = 0; i < n; i++) {
       const b = garland.appendChild(document.createElement('span')); b.className = 'silva-bulb';
-      b.style.cssText = `left:${i * 48 + 11}px;--c:${colors[i % 4][1]};--t:${(2.8 + i * .37 % 1.6).toFixed(2)}s;--d:${-(i * .7 % 3.6).toFixed(2)}s`;
+      b.style.cssText = `left:${i * 65 + 24}px;top:${7 + 9 * Math.sin(i * Math.PI / 2)}px;--c:${colors[i % colors.length]};--t:${(2.8 + i * .37 % 1.6).toFixed(2)}s;--d:${-(i * .7 % 3.6).toFixed(2)}s`;
       b.appendChild(document.createElement('i'));
-      const img = b.appendChild(document.createElement('img')); img.src = colors[i % 4][0]; img.alt = ''; img.draggable = false;
+      b.appendChild(Object.assign(document.createElement('span'), { className: 'glass' }));
+      b.appendChild(Object.assign(document.createElement('span'), { className: 'base' }));
       b.addEventListener('pointerenter', () => b.classList.add('sway'));
       b.addEventListener('animationend', e => { if (e.animationName === 'silva-sway') b.classList.remove('sway'); });
     }
@@ -139,7 +146,7 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
       x.stroke();
     }
   });
-  let W, H, flakes, bits = [];
+  let W, H, flakes = [], bits = [];
   function resize() {
     const dpr = Math.min(devicePixelRatio || 1, 2); W = root.clientWidth; H = innerHeight;
     cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; c.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -169,7 +176,7 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
     b.el.lastChild.style.transform = `rotate(${b.rot}rad)`;
   }
   function detach(b) { [b.X, b.Y] = pos(b); b.d = null; }
-  const at = (x, y) => balls.find(b => { const p = pos(b); return (!b.d || b.d.alpha > .5) && Math.hypot(x - p[0], y - p[1]) <= b.r + 8; });
+  const at = (x, y) => balls.find(b => { const p = pos(b); return (!b.d || b.d.alpha > .5) && Math.hypot(x - p[0], y - p[1]) <= b.r + 16; });
 
   let prev = null, travel = 0, spawned = 0, swallow = false;
   function move(e) {
@@ -203,9 +210,9 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
     // Новый снежок: только если курсор ведут прямо по сугробу.
     for (const d of drifts.values()) {
       const lx = x + scrollX - d.X, ly = y + scrollY - d.Y;
-      if (d.alpha < .5 || lx < 8 || lx > d.w - 8 || ly < surface(d, lx) - 4 || ly > 4) continue;
+      if (d.alpha < .5 || lx < 8 || lx > d.w - 8 || ly < surface(d, lx) - 18 || ly > surface(d, lx) + 20) continue;
       travel += dist;
-      if (travel < 34 || now - spawned < 650) return;
+      if (travel < 18 || now - spawned < 650) return;
       if (balls.length >= MAXB) {
         const old = balls.find(s => s.d && s.idle > 3); if (!old) return; remove(old);
       }
@@ -247,25 +254,86 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
   function burst(x, r) {
     for (let j = 0, n = 10 + r / 2 | 0; j < n; j++) bits.push({ x, y: H - 6, vx: rand(-230, 230), vy: rand(-430, -100), s: rand(7, 9 + r / 2), a: rand(0, 6.3), w: rand(-7, 7), life: rand(.6, 1.1) });
   }
+  function eatDrift(d, x, b, dt, now) {
+    if (!d.curH || !d.curH.length) return;
+    let changed = false, collected = 0;
+    for (let i = 0; i < d.curH.length; i++) {
+      const px = i * d.w / d.n, dist = Math.abs(px - x);
+      if (dist > b.r + 10) continue;
+      const weight = Math.exp(-((dist / Math.max(8, b.r * .75)) ** 2));
+      const ate = Math.min(d.curH[i], 7.5 * dt * weight);
+      if (ate > .001) {
+        d.curH[i] = Math.max(0, d.curH[i] - ate);
+        d.eatUntil[i] = now + 2400;
+        collected += ate;
+        changed = true;
+      }
+    }
+    if (changed) {
+      b.r = Math.min(RMAX, b.r + collected * .28);
+      renderDrift(d);
+    }
+  }
+  function eatHeld(b, dt, now) {
+    if (!b.held) return;
+    for (const d of drifts.values()) {
+      if (!d.w || d.alpha < .5) continue;
+      const lx = b.X - d.X + scrollX;
+      if (lx < 0 || lx > d.w) continue;
+      const sy = d.Y + surface(d, lx) - scrollY;
+      if (Math.abs(b.Y - sy) <= b.r + 14) eatDrift(d, lx, b, dt, now);
+    }
+  }
+  function regenerateDrifts(dt, now) {
+    for (const d of drifts.values()) {
+      if (!d.curH || !d.curH.length) continue;
+      let changed = false;
+      for (let i = 0; i < d.curH.length; i++) {
+        if (now < d.eatUntil[i]) continue;
+        const next = d.curH[i] + (d.targetH[i] - d.curH[i]) * (1 - Math.exp(-dt * 1.15));
+        if (Math.abs(next - d.curH[i]) > .01) {
+          d.curH[i] = next;
+          changed = true;
+        } else if (d.curH[i] !== d.targetH[i]) {
+          d.curH[i] = d.targetH[i];
+          changed = true;
+        }
+      }
+      if (changed) renderDrift(d);
+    }
+  }
   function step(b, dt) {
     b.born += dt;
     if (b.held) {
       const k = 1 - Math.exp(-dt * 30), dx = (b.tx - b.X) * k;
       b.X += dx; b.Y += (b.ty - b.Y) * k; b.rot += dx / b.r;
+      eatHeld(b, dt, performance.now());
     } else if (b.d) {
       // Карточка исчезла или скрыта: снежок убираем вместе с сугробом.
       if (!b.d.w || !b.d.alpha) return remove(b);
       const dx = b.v * dt;
       b.x += dx; b.rot += dx / b.r; b.v *= Math.exp(-dt * 1.8);
       b.r = Math.min(RMAX, Math.sqrt(b.r * b.r + Math.abs(dx) * .9));
+      eatDrift(b.d, b.x, b, dt, performance.now());
       if (b.x < 2 || b.x > b.d.w - 2) {
         const v = b.v; detach(b); b.vx = Math.sign(v || 1) * Math.max(80, Math.abs(v)); b.vy = 0;
       } else if (Math.abs(b.v) < 6) { b.v = 0; b.idle += dt; if (b.idle > MELT) return remove(b); }
       else b.idle = 0;
     } else {
       b.vy += G * dt; b.X += b.vx * dt; b.Y += b.vy * dt; b.rot += b.vx * dt / b.r;
-      // От боковых краёв окна отскакивает, о нижний рассыпается.
       if (b.X < b.r && b.vx < 0 || b.X > W - b.r && b.vx > 0) b.vx *= -.55;
+      if (b.vy >= 0) {
+        for (const d of drifts.values()) {
+          if (!d.w || d.alpha < .5) continue;
+          const lx = b.X - d.X + scrollX;
+          if (lx < 2 || lx > d.w - 2) continue;
+          const sy = d.Y + surface(d, lx) - scrollY;
+          if (b.Y + b.r >= sy && b.Y - b.r < sy) {
+            b.d = d; b.x = clamp(lx, 2, d.w - 2); b.v = b.vx * .28; b.vx = 0; b.vy = 0; b.idle = 0;
+            break;
+          }
+        }
+      }
       if (b.Y >= H - b.r) { burst(clamp(b.X, 0, W), b.r); return remove(b); }
     }
     place(b);
@@ -274,6 +342,7 @@ html.snow-grab,html.snow-grab *{cursor:grabbing!important;user-select:none!impor
   let last = performance.now();
   function frame(ms) {
     const dt = clamp((ms - last) / 1000, .001, .033); last = ms;
+    regenerateDrifts(dt, ms);
     for (let i = balls.length - 1; i >= 0; i--) step(balls[i], dt);
     c.clearRect(0, 0, W, H);
     if (!calm.matches) for (const f of flakes) {
