@@ -497,7 +497,6 @@
 
   /* stats: shared/silva.js */
 })();
-
 /* Автообновление кэша: если на сервере изменились страница, CSS или JS,
    браузер сам обновляет закэшированные копии и один раз перезагружает страницу. */
 (() => {
@@ -529,6 +528,3 @@
       .catch(() => {});
   } catch (e) {}
 })();
-
-/* Зимний снег */
-document.head.appendChild(Object.assign(document.createElement('script'), { src: 'snow.js?v=1' }));
